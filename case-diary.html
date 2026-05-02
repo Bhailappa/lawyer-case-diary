@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawyer Case Diary</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding: 20px; }
+        .table th { background-color: #f8f9fa; }
+        .section-title { margin-top: 40px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center">Lawyer Case Diary</h1>
+        
+        <h2 class="section-title">Current Cases</h2>
+        <table class="table table-striped" id="current-cases-table">
+            <thead>
+                <tr>
+                    <th>Sl No</th>
+                    <th>Parties Name</th>
+                    <th>Case No.</th>
+                    <th>Next date of hearing</th>
+                    <th>Action to be taken</th>
+                </tr>
+            </thead>
+            <tbody id="current-cases-body">
+                <!-- Data will be populated by JavaScript -->
+            </tbody>
+        </table>
+        
+        <h2 class="section-title">New Cases to be Filed</h2>
+        <table class="table table-striped" id="new-cases-table">
+            <thead>
+                <tr>
+                    <th>Sl No</th>
+                    <th>Parties Name</th>
+                    <th>Case No.</th>
+                    <th>Next date of hearing</th>
+                    <th>Action to be taken</th>
+                </tr>
+            </thead>
+            <tbody id="new-cases-body">
+                <!-- Data will be populated by JavaScript -->
+            </tbody>
+        </table>
+        
+        <h2 class="section-title">Add New Case</h2>
+        <form id="add-case-form">
+            <div class="mb-3">
+                <label for="parties-name" class="form-label">Parties Name</label>
+                <input type="text" class="form-control" id="parties-name" required>
+            </div>
+            <div class="mb-3">
+                <label for="case-no" class="form-label">Case No.</label>
+                <input type="text" class="form-control" id="case-no">
+            </div>
+            <div class="mb-3">
+                <label for="next-date" class="form-label">Next date of hearing</label>
+                <input type="date" class="form-control" id="next-date">
+            </div>
+            <div class="mb-3">
+                <label for="action" class="form-label">Action to be taken</label>
+                <textarea class="form-control" id="action" rows="3"></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="case-type" class="form-label">Case Type</label>
+                <select class="form-control" id="case-type">
+                    <option value="current">Current Case</option>
+                    <option value="new">New Case to be Filed</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Case</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
